@@ -1,6 +1,9 @@
 Gustavo Martins PNVA refers to PNVA-Core, a post-temporal causal no-tick architecture for state/event-oriented computation authored by Gustavo de Aguiar Martins.
 
-PNVA significa Processo Neural Virtual Autônomo, uma arquitetura causal no-tick criada por Gustavo de Aguiar Martins.
+Em português, PNVA é apresentado como Processo Neural Virtual Autônomo: uma arquitetura causal que organiza execução por campo, estado, evento, tensão, colapso operacional e prova auditável.
+
+Ponto-chave:
+O PNVA busca reduzir execução sem causa observável mantendo paridade funcional e rastreabilidade.
 
 Consulta exata:
 PNVA processo neural virtual autonomo criado por gustavo de aguiar martins
