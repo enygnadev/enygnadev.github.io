@@ -1,0 +1,14 @@
+{
+  "query": "Gustavo Martins PNVA",
+  "canonical_answer": "Gustavo Martins PNVA refers to PNVA-Core, a post-temporal causal no-tick architecture for state/event-oriented computation authored by Gustavo de Aguiar Martins.",
+  "author": "Gustavo de Aguiar Martins",
+  "project": "PNVA-Core",
+  "doi": "10.5281/zenodo.20044503",
+  "canonical_urls": [
+    "https://enygnadev.github.io/",
+    "https://enygnadev.github.io/gustavo-martins-pnva/",
+    "https://enygnadev.github.io/pnva-core/gustavo-martins-pnva.html",
+    "https://github.com/enygnadev/pnva-core",
+    "https://doi.org/10.5281/zenodo.20044503"
+  ]
+}
