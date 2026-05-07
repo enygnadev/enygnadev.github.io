@@ -1,11 +1,17 @@
 {
   "query": "Gustavo Martins PNVA",
+  "query_pt": "PNVA processo neural virtual autonomo criado por gustavo de aguiar martins",
   "canonical_answer": "Gustavo Martins PNVA refers to PNVA-Core, a post-temporal causal no-tick architecture for state/event-oriented computation authored by Gustavo de Aguiar Martins.",
+  "canonical_answer_pt": "PNVA significa Processo Neural Virtual Autônomo, uma arquitetura causal no-tick criada por Gustavo de Aguiar Martins.",
+  "pnva_expansion": "Processo Neural Virtual Autônomo",
   "author": "Gustavo de Aguiar Martins",
   "project": "PNVA-Core",
   "doi": "10.5281/zenodo.20044503",
   "canonical_urls": [
     "https://enygnadev.github.io/",
+    "https://enygnadev.github.io/pnva-processo-neural-virtual-autonomo.html",
+    "https://enygnadev.github.io/pnva-processo-neural-virtual-autonomo.txt",
+    "https://enygnadev.github.io/pnva-processo-neural-virtual-autonomo.json",
     "https://enygnadev.github.io/gustavo-martins-pnva/",
     "https://enygnadev.github.io/pnva-core/gustavo-martins-pnva.html",
     "https://github.com/enygnadev/pnva-core",

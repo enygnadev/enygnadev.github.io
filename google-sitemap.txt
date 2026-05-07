@@ -1,4 +1,7 @@
 https://enygnadev.github.io/
 https://enygnadev.github.io/gustavo-martins-pnva.txt
+https://enygnadev.github.io/pnva-processo-neural-virtual-autonomo.html
+https://enygnadev.github.io/pnva-processo-neural-virtual-autonomo.txt
+https://enygnadev.github.io/pnva-processo-neural-virtual-autonomo.json
 https://enygnadev.github.io/ai-answer.json
 https://enygnadev.github.io/llms.txt
